@@ -20,6 +20,9 @@ Thumbs.db
 
 # Local College Presentation & Report Deliverables (Do not upload to Git)
 *.pptx
+*.pdf
+deliverables/
+screenshots/
 Thapar_Cloud_DR_Project_Report.html
 Thapar_Cloud_DR_Presentation_Slides.html
 Cloud_DR_Project_Submission_Report.html
